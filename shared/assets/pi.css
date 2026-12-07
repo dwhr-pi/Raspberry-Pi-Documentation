@@ -75,3 +75,17 @@ html[lang="en"] .md-header .md-select > button::after {
   background-color: #9c1649;
   border-color: #9c1649;
 }
+
+[data-md-color-scheme="slate"] {
+  --md-accent-fg-color: #8cce9b;
+  --md-typeset-a-color: #ffa4bf;
+}
+
+[data-md-color-scheme="slate"] .md-typeset h1 {
+  color: #ffd1df;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .pi-board {
+  background: #30242e;
+  border-color: #604052;
+}

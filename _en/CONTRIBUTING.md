@@ -1,4 +1,12 @@
-# Contributing
+# Contribute
+
+## Contribute to this edition
+
+Check the [issues for this edition](https://github.com/dwhr-pi/Raspberry-Pi-Documentation/issues) first. Include the page, its language and, where relevant, the Raspberry Pi model and OS version. Use the [Raspberry Pi forums](https://forums.raspberrypi.com/) for general support.
+
+To submit a pull request, fork the [repository](https://github.com/dwhr-pi/Raspberry-Pi-Documentation), create a branch, and edit the relevant German or English Markdown file. Preview the changes locally and list the pages you checked in the pull request.
+
+## Upstream documentation guidelines
 
 Please read our contribution guidelines before creating an issue or pull request.
 

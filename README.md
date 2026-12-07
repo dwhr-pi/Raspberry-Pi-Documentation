@@ -60,6 +60,21 @@ In Ubuntu or WSL, install `git`, `python3` and `python3-venv`. Clone this reposi
 
 Run `.venv/bin/python scripts/serve.py` and wait for the local address to appear. Open the [English edition](http://127.0.0.1:18437/en/) or the [German edition](http://127.0.0.1:18437/). Read and search in the browser, then edit the Markdown in [`_en`](_en/index.md) or [`_de`](_de/index.md) using your editor. Press `Ctrl+C` and start the server again to rebuild both editions after edits.
 
+## Mitwirken
+
+[Mitwirken und unterstützen](_de/contribute.md) · [Contribute and support](_en/contribute.md)
+
+Im [Mitmach-Leitfaden](CONTRIBUTING.md) findest du den Ablauf für Fehlerberichte und Pull Requests auf Deutsch und Englisch.
+
 ## Quellen und Lizenz
 
 Die historischen Texte gehen auf die [Raspberry Pi Documentation](https://github.com/raspberrypi/documentation) zurück. Die Angaben zu neueren Modellen basieren auf der aktuellen offiziellen Hardware-Dokumentation. Die Projektlizenz steht in [LICENCE.md](LICENCE.md).
+
+
+## Weitere Linux-Wissensquellen
+
+- [Debian-Referenz](https://github.com/dwhr-pi/Debian-Referenz) – Handbuch zu Debian, Paketverwaltung und Systemadministration.
+- [DietPi-Dokumentation](https://github.com/dwhr-pi/DietPi-Docs) – Anleitungen für ein schlankes Linux auf Einplatinencomputern.
+
+
+Die Anbieter-Symbole in der Mitmachseite stammen aus [Font Awesome Free](https://fontawesome.com/license/free) (Icons CC BY 4.0). Die Marken gehören Patreon bzw. PayPal.

@@ -1,4 +1,12 @@
-# Beitragen
+# Mitwirken
+
+## Zu dieser Ausgabe beitragen
+
+Prüfe zuerst die [Issues zu dieser Ausgabe](https://github.com/dwhr-pi/Raspberry-Pi-Documentation/issues). Nenne die Seite, die Sprache und gegebenenfalls das Raspberry-Pi-Modell und die Betriebssystemversion. Für allgemeine Fragen steht das [Raspberry Pi Forum](https://forums.raspberrypi.com/) zur Verfügung.
+
+Für einen Pull Request forke das [Repository](https://github.com/dwhr-pi/Raspberry-Pi-Documentation), erstelle einen Branch und ändere die passende deutsche oder englische Markdown-Datei. Prüfe die Änderung mit der lokalen Vorschau und nenne die geprüften Seiten im Pull Request.
+
+## Hinweise der ursprünglichen Dokumentation
 
 Bitte lesen Sie unsere Beitragsrichtlinien, bevor Sie ein Issue oder einen Pull-Request erstellen.
 

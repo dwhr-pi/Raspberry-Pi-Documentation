@@ -5,6 +5,19 @@ docs_dir: _en
 site_dir: _build/en
 theme:
   language: en
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
 plugins:
   - search:
       lang: en

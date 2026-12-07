@@ -12,6 +12,19 @@ theme:
   name: material
   custom_dir: overrides
   language: de
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Dunkles Design
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Helles Design
   logo: assets/raspberry-pi-logo-white.svg
   favicon: assets/raspberry-pi-logo.svg
   font: false
