@@ -1,0 +1,47 @@
+site_name: Pi Docs
+site_description: Deutsch-englische Raspberry-Pi-Dokumentation
+site_url: http://127.0.0.1:18437/
+docs_dir: _de
+site_dir: _build/de
+
+theme:
+  name: material
+  language: de
+  logo: assets/raspberry-pi-logo-white.svg
+  favicon: assets/raspberry-pi-logo.svg
+  font: false
+  features:
+    - content.code.copy
+    - navigation.indexes
+    - navigation.top
+    - search.highlight
+
+plugins:
+  - search:
+      lang: de
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+hooks:
+  - scripts/shared_assets.py
+
+extra_css:
+  - assets/pi.css
+
+extra:
+  alternate:
+    - name: Deutsch
+      link: /
+      lang: de
+    - name: English
+      link: /en/
+      lang: en

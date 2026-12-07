@@ -1,44 +1,25 @@
-# Raspberry Pi-Dokumentation
+# Pi Docs
 
-Dies ist die offizielle Dokumentation für den Raspberry Pi, geschrieben von der [Raspberry Pi Foundation](https://www.raspberrypi.org/) mit Community-Beiträgen.
+Raspberry-Pi-Handbuch auf Deutsch und Englisch mit älteren Anleitungen und einer Übersicht für Raspberry Pi 5, Pi 500, Pi 500+ und Compute Module 5.
 
-## Inhalt
+## Vorschau in Ubuntu oder WSL starten
 
-- [Setup/Schnellstart](setup/README.md)
-    - Erste Schritte mit Ihrem Raspberry Pi, einschließlich dessen, was Sie brauchen und wie Sie ihn booten können
-- [Installation](installation/README.md)
-    - Installieren eines Betriebssystems auf Ihrem Raspberry Pi
-- [Bedienungsanleitung](usage/README.md)
-    - Erkunden Sie den Desktop und probieren Sie alle Hauptanwendungen aus
-- [Konfiguration](configuration/README.md)
-    - Konfigurieren Sie die Einstellungen des Pi nach Ihren Bedürfnissen
-- [Fernzugriff](remote-access/README.md)
-    - Fernzugriff auf Ihren Pi über SSH, VNC oder über das Web
-- [Linux](linux/README.md)
-    - Grundlegende Linux-Nutzung für Anfänger und fortgeschrittene Informationen für Power-User
-- [Raspberry Pi OS](raspbian/README.md)
-    - Informationen zum empfohlenen Betriebssystem für Raspberry Pi
-- [Hardware](hardware/README.md)
-    - Technische Daten zur Raspberry Pi Hardware und zum Kameramodul
+Öffne das Projektverzeichnis in Ubuntu. Falls das Python-Modul für virtuelle Umgebungen fehlt, installiere zuerst das Ubuntu-Paket `python3-venv`.
 
-## Allgemeine Dokumentationshilfe
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python scripts/serve.py
+```
 
-Zusätzlich zu den oben genannten Themen haben wir eine Reihe von [Häufig gestellten Fragen](faqs/README.md) und ein [Glossar](glossary/README.md), die Ihnen bei technischen Begriffen helfen, die Ihnen in unserer Dokumentation begegnen.
+Der Server baut beide Sprachfassungen und lauscht lokal auf Port **18437**. Öffne [Deutsch](http://127.0.0.1:18437/) oder [English](http://127.0.0.1:18437/en/). Die Sprachauswahl steht neben der Suche. Mit `Ctrl+C` beendest du die Vorschau. Starte sie nach Änderungen neu. Für einen anderen freien Port verwende beispielsweise `.venv/bin/python scripts/serve.py --port 18438`.
 
-## Beiträge
+Die Markdown-Quellen liegen in [`_de`](_de/index.md) und [`_en`](_en/index.md). Beide greifen auf Bilder und Downloads in [`shared`](shared/) zu. Die Ordnerstruktur der historischen Kapitel wurde innerhalb der Sprachordner beibehalten.
 
-Wenn Sie etwas zu beheben oder Details hinzufügen möchten, [Datei ein Problem](https://github.com/raspberrypi/documentation/issues) auf GitHub, um zu sehen, ob es wahrscheinlich akzeptiert wird, dann senden Sie eine Pull-Anfrage mit Ihre Änderung (eine PR pro Ausgabe).
+## Start the preview
 
-Dies ist kein offenes Wiki; wir möchten es prägnant und minimal halten, akzeptieren aber Korrekturen und geeignete Ergänzungen.
+Run the three commands above from the project directory using Ubuntu or WSL. The first run creates a virtual environment and installs MkDocs. Open the [English edition](http://127.0.0.1:18437/en/) once both builds finish. Use the header to change languages. Restart the preview to pick up edits.
 
-Siehe unsere [Beitragsrichtlinie](CONTRIBUTING.md).
+## Quellen und Lizenz
 
-## Lizenz
-
-Sofern nicht anders angegeben, unterliegt alles in diesem Repository der folgenden Lizenz:
-
-[![Creative Commons Attribution-ShareAlike 4.0 International](https://licensebuttons.net/l/by-sa/4.0/88x31.png)](https://creativecommons.org/licenses/by-sa/4.0/ )
-
-***Raspberry Pi Dokumentation*** von der [Raspberry Pi Foundation](https://www.raspberrypi.org/) ist unter der [Creative Commons Attribution 4.0 International Licence](https://creativecommons.org/licenses/by-sa/4.0/) lizenziert.
-
-Basierend auf einer Arbeit unter https://github.com/raspberrypi/documentation
+Die historischen Texte gehen auf die [Raspberry Pi Documentation](https://github.com/raspberrypi/documentation) zurück. Die Angaben zu neueren Modellen basieren auf der aktuellen offiziellen Hardware-Dokumentation. Die Projektlizenz steht in [LICENCE.md](LICENCE.md).

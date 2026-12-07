@@ -1,0 +1,52 @@
+:root {
+  --md-primary-fg-color: #9c1649;
+  --md-primary-fg-color--dark: #741033;
+  --md-accent-fg-color: #247044;
+  --md-typeset-a-color: #8c1642;
+}
+
+.md-header {
+  box-shadow: none;
+  border-bottom: 3px solid #6fae70;
+}
+
+.md-header .md-select > button {
+  display: inline-flex;
+  align-items: center;
+  gap: .28rem;
+  white-space: nowrap;
+}
+
+html[lang="de"] .md-header .md-select > button::after {
+  content: "Deutsch";
+}
+
+html[lang="en"] .md-header .md-select > button::after {
+  content: "English";
+}
+
+.md-header .md-select > button::after {
+  font-size: .68rem;
+  font-weight: 600;
+}
+
+.md-typeset h1 {
+  color: #43142a;
+  font-weight: 700;
+  letter-spacing: -.025em;
+}
+
+.md-typeset .pi-board {
+  display: block;
+  max-width: min(100%, 34rem);
+  margin: 1.4rem auto;
+  padding: .8rem;
+  background: #f9f0f3;
+  border: 1px solid #eddae3;
+  border-radius: .65rem;
+}
+
+.md-typeset .md-button--primary {
+  background-color: #9c1649;
+  border-color: #9c1649;
+}

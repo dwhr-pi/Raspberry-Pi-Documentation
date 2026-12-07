@@ -1,3 +1,5 @@
 _build/
+.venv/
+__pycache__/
 Gemfile.lock
 .DS_Store

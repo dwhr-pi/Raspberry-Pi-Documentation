@@ -1,0 +1,10 @@
+INHERIT: mkdocs.yml
+site_description: Raspberry Pi documentation in English and German
+site_url: http://127.0.0.1:18437/en/
+docs_dir: _en
+site_dir: _build/en
+theme:
+  language: en
+plugins:
+  - search:
+      lang: en
