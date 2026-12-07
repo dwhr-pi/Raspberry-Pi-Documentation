@@ -99,7 +99,7 @@ Dies ist wahrscheinlich auch ein Nebeneffekt des aktivierten Overscans, versuche
 
 ### Mein Bildschirm funktioniert nicht mit meinem alten Model B oder Model A Pi
 
-Das Model A oder B Pi benötigt ein paar zusätzliche Verbindungen und eine zusätzliche Konfigurationszeile. Siehe [die Supportseite für ältere Displays] (legacy.md).
+Das Model A oder B Pi benötigt ein paar zusätzliche Verbindungen und eine zusätzliche Konfigurationszeile. Siehe [die Supportseite für ältere Displays](legacy.md).
 
 ### Einige Fenster sind am unteren Bildschirmrand abgeschnitten, sodass ich sie nicht verwenden kann
 

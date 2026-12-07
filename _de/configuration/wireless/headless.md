@@ -2,7 +2,7 @@
 
 Wenn Sie keinen Monitor oder keine Tastatur verwenden, um Ihren Pi (bekannt als Headless) zu betreiben, Sie aber dennoch einige drahtlose Einstellungen vornehmen müssen, gibt es eine Möglichkeit, drahtloses Netzwerk und SSH beim Erstellen eines Images zu aktivieren.
 
-Sobald ein Image auf einer SD-Karte erstellt wurde, kann durch Einlegen in einen Kartenleser auf einem Linux- oder Windows-Rechner auf den [Boot-Ordner] (../boot_folder.md) zugegriffen werden. Das Hinzufügen bestimmter Dateien zu diesem Ordner aktiviert bestimmte Setup-Funktionen beim ersten Start des Pi selbst.
+Sobald ein Image auf einer SD-Karte erstellt wurde, kann durch Einlegen in einen Kartenleser auf einem Linux- oder Windows-Rechner auf den [Boot-Ordner](../boot_folder.md) zugegriffen werden. Das Hinzufügen bestimmter Dateien zu diesem Ordner aktiviert bestimmte Setup-Funktionen beim ersten Start des Pi selbst.
 
 ## Drahtloses Netzwerk einrichten
 

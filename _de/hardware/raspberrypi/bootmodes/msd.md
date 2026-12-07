@@ -8,7 +8,7 @@ Siehe die [Bootmodes-Dokumentation](README.md) für die Bootreihenfolge und alte
 
 Beachten Sie, dass sich „USB-Massenspeicher-Boot“ vom „USB-Geräte-Boot-Modus“ unterscheidet. [USB-Gerätestartmodus](device.md) ermöglicht es einem Raspberry Pi, der an einen Computer angeschlossen ist, als USB-Gerät zu booten, wobei Dateien von diesem Computer verwendet werden.
 
-Wenn Sie ein bestimmtes USB-Gerät nicht zum Booten Ihres Raspberry Pi verwenden können, können Sie alternativ den speziellen bootcode.bin-only Boot-Modus verwenden, wie [hier] (README.md) beschrieben. Dieser Pi bootet immer noch von der SD-Karte, aber `bootcode.bin` ist die einzige Datei, die von ihm gelesen wird.
+Wenn Sie ein bestimmtes USB-Gerät nicht zum Booten Ihres Raspberry Pi verwenden können, können Sie alternativ den speziellen bootcode.bin-only Boot-Modus verwenden, wie [hier](README.md) beschrieben. Dieser Pi bootet immer noch von der SD-Karte, aber `bootcode.bin` ist die einzige Datei, die von ihm gelesen wird.
 
 <a name="pi4"></a>
 ## Raspberry Pi 4
@@ -23,7 +23,7 @@ Der vollständige Satz der Bootmodus-Optionen ist auf der Seite [Bootloader-Konf
 
 ## Raspberry Pi 2B v1.2, 3A+, 3B, Rechenmodul 3
 
-Auf dem Raspberry Pi 2B v1.2, 3A+, 3B und Compute Module 3 müssen Sie zuerst den [USB-Host-Boot-Modus] (host.md) aktivieren. Dies ermöglicht das Booten von USB-Massenspeicher und [Netzwerkboot](net.md). Beachten Sie, dass der Netzwerkstart auf dem Raspberry Pi 3A+ nicht unterstützt wird.
+Auf dem Raspberry Pi 2B v1.2, 3A+, 3B und Compute Module 3 müssen Sie zuerst den [USB-Host-Boot-Modus](host.md) aktivieren. Dies ermöglicht das Booten von USB-Massenspeicher und [Netzwerkboot](net.md). Beachten Sie, dass der Netzwerkstart auf dem Raspberry Pi 3A+ nicht unterstützt wird.
 
 Um den USB-Host-Boot-Modus zu aktivieren, muss der Raspberry Pi von einer SD-Karte mit einer speziellen Option gebootet werden, um das USB-Host-Boot-Modus-Bit im einmalig programmierbaren (OTP) Speicher zu setzen. Nach dem Setzen dieses Bits wird die SD-Karte nicht mehr benötigt. **Beachten Sie, dass alle Änderungen, die Sie am OTP vornehmen, dauerhaft sind und nicht rückgängig gemacht werden können.**
 

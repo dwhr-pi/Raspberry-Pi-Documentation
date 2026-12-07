@@ -5,4 +5,5 @@ Sie können einen Webserver auf einem Raspberry Pi verwenden, um eine vollständ
 Es stehen verschiedene Webserver zur Verfügung, mit unterschiedlichen Vorteilen für die Nutzung:
 
 - [Apache](apache.md)
+- [Community-Anleitung: Apache und PHP einrichten](community-apache.md)
 - [NGINX](nginx.md)

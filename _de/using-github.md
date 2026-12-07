@@ -6,7 +6,7 @@ https://github.com/raspberrypi/documentation
 
 Obwohl Sie die Dokumentation im offiziellen Repository nicht direkt ändern können, können Sie sich alle Quelldateien ansehen und sehen, wie alles angeordnet ist. Die Quelldateien und Ordner folgen der hierarchischen Dokumentation, wie sie auf der Raspberry Pi-Website zu finden ist.
 
-Bevor Sie Änderungen vornehmen, sollten Sie [hier] (https://www.raspberrypi.org/documentation/CONTRIBUTING.md) überprüfen, ob Ihr Beitrag wahrscheinlich angenommen wird.
+Bevor Sie Änderungen vornehmen, sollten Sie [hier](https://www.raspberrypi.org/documentation/CONTRIBUTING.md) überprüfen, ob Ihr Beitrag wahrscheinlich angenommen wird.
 
 Um eine neue oder korrigierte Dokumentation einzureichen, müssen Sie ein GitHub-Konto erstellen (falls Sie noch keins haben) und das ursprüngliche Repository auf Ihr Konto **verzweigen**. Sie nehmen nach Belieben Änderungen vor, speichern sie in Ihrem Repository und senden dann einen sogenannten **Pull-Request** an das ursprüngliche Raspberry Pi-Repository. Dieser Pull-Request (**PR**) erscheint dann im Raspberry-Pi-Repository, wo es von den Betreuern bewertet, kopiert und ggf. mit dem offiziellen Repository zusammengeführt werden kann.
 

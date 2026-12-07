@@ -11,7 +11,7 @@ PuTTY starten. Sie sehen den folgenden Konfigurationsbildschirm:
 
 Geben Sie die IP-Adresse des Pi in das Feld "Hostname" ein und klicken Sie auf die Schaltfläche "Öffnen". Wenn beim Klicken auf die Schaltfläche "Öffnen" nichts passiert und Sie schließlich die Meldung "Netzwerkfehler: Zeitüberschreitung der Verbindung" sehen, haben Sie wahrscheinlich die falsche IP-Adresse für den Pi eingegeben.
 
-Wenn Sie die IP-Adresse nicht kennen, geben Sie `hostname -I` in die Raspberry Pi-Befehlszeile ein. Es gibt weitere Möglichkeiten, Ihre IP-Adresse [hier] (../ip-address.md) zu finden.
+Wenn Sie die IP-Adresse nicht kennen, geben Sie `hostname -I` in die Raspberry Pi-Befehlszeile ein. Es gibt weitere Möglichkeiten, Ihre IP-Adresse [hier](../ip-address.md) zu finden.
 
 ## 2. Verbinden
 Wenn die Verbindung funktioniert, sehen Sie die unten angezeigte Sicherheitswarnung. Sie können es getrost ignorieren und auf die Schaltfläche "Ja" klicken. Sie sehen diese Warnung nur, wenn PuTTY zum ersten Mal eine Verbindung zu einem Raspberry Pi herstellt, die es noch nie zuvor gesehen hat.

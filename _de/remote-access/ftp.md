@@ -95,4 +95,4 @@ Starten Sie `pure-ftpd` erneut und übernehmen Sie die obigen Einstellungen.
 sudo service pure-ftpd neustart
 ```
 
-Weitere Informationen zu Pure-FTPd und Dokumentation finden Sie auf der offiziellen Website von [Pure-FTPd] (https://www.pureftpd.org/project/pure-ftpd).
+Weitere Informationen zu Pure-FTPd und Dokumentation finden Sie auf der offiziellen Website von [Pure-FTPd](https://www.pureftpd.org/project/pure-ftpd).

@@ -1,10 +1,10 @@
-# Industrieller Einsatz des Raspberry Pi
+# Industrielle Verwendung
 
 Der Raspberry Pi wird oft als Teil eines anderen Produkts verwendet. Diese Dokumentation beschreibt einige zusätzliche Funktionen, die zur Verwendung anderer Funktionen des Pi verfügbar sind.
 
 ## Kunden-OTP-Einstellungen
 
-Es gibt eine Reihe von OTP-Werten, die verwendet werden können. Um eine Liste aller [OTP-Werte] (../raspberrypi/otpbits.md) anzuzeigen, können Sie Folgendes verwenden:
+Es gibt eine Reihe von OTP-Werten, die verwendet werden können. Um eine Liste aller [OTP-Werte](../raspberrypi/otpbits.md) anzuzeigen, können Sie Folgendes verwenden:
 
 ```
 pi@raspberrypi:~ $ vcgencmd otp_dump

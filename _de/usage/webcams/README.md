@@ -1,6 +1,6 @@
 # Verwendung einer Standard-USB-Webcam
 
-Anstatt das Raspberry Pi [Kameramodul] (../camera/README.md) zu verwenden, können Sie eine Standard-USB-Webcam verwenden, um Bilder und Videos auf dem Raspberry Pi aufzunehmen.
+Anstatt das Raspberry Pi [Kameramodul](../camera/README.md) zu verwenden, können Sie eine Standard-USB-Webcam verwenden, um Bilder und Videos auf dem Raspberry Pi aufzunehmen.
 
 Beachten Sie, dass die Qualität und Konfigurierbarkeit des Kameramoduls einer Standard-USB-Webcam weit überlegen ist.
 

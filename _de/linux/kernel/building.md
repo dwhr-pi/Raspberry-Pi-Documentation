@@ -11,7 +11,7 @@ Die folgenden Anweisungen sind in native Builds und Cross-Compilierung unterteil
 
 ## Local building
 
-Installieren Sie auf einem Raspberry Pi zuerst die neueste Version von [Raspberry Pi OS] (https://www.raspberrypi.org/downloads/). Starten Sie dann Ihren Pi, schließen Sie Ethernet an, um Zugriff auf die Quellen zu erhalten, und melden Sie sich an.
+Installieren Sie auf einem Raspberry Pi zuerst die neueste Version von [Raspberry Pi OS](https://www.raspberrypi.org/downloads/). Starten Sie dann Ihren Pi, schließen Sie Ethernet an, um Zugriff auf die Quellen zu erhalten, und melden Sie sich an.
 
 Installieren Sie zuerst Git und die Build-Abhängigkeiten:
 
@@ -82,7 +82,7 @@ Zusätzlich zu Ihren Kernel-Konfigurationsänderungen möchten Sie vielleicht di
 ```
 CONFIG_LOCALVERSION="-v7l-MY_CUSTOM_KERNEL"
 ```
-Sie können diese Einstellung auch grafisch ändern, wie in [den Anweisungen zur Kernel-Konfiguration] (configuring.md) gezeigt. Es befindet sich unter "Allgemeines Setup" => "Lokale Version - an Kernel-Release anhängen".
+Sie können diese Einstellung auch grafisch ändern, wie in [den Anweisungen zur Kernel-Konfiguration](configuring.md) gezeigt. Es befindet sich unter "Allgemeines Setup" => "Lokale Version - an Kernel-Release anhängen".
 
 ### Building
 

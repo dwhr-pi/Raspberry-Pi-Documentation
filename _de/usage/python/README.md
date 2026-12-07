@@ -231,7 +231,7 @@ Speichern Sie dann diese Datei (`File > Save` oder `Strg + S`) und führen Sie s
 
 ## Ausführen von Python-Dateien über die Befehlszeile
 
-Sie können eine Python-Datei in einem Standard-[Editor] (../../linux/usage/text-editors.md) schreiben und sie als Python-Skript über die Befehlszeile ausführen. Navigieren Sie einfach zu dem Verzeichnis, in dem die Datei gespeichert ist (verwenden Sie `cd` und `ls` als Anleitung) und führen Sie sie mit `python3` aus, z. `python3 hallo.py`.
+Sie können eine Python-Datei in einem Standard-[Editor](../../linux/usage/text-editors.md) schreiben und sie als Python-Skript über die Befehlszeile ausführen. Navigieren Sie einfach zu dem Verzeichnis, in dem die Datei gespeichert ist (verwenden Sie `cd` und `ls` als Anleitung) und führen Sie sie mit `python3` aus, z. `python3 hallo.py`.
 
 ![Python-Befehlszeile](images/run-python.png)
 

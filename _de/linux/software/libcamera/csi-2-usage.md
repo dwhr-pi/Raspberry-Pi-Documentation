@@ -16,7 +16,7 @@ Dieser Treiber integriert den Quelltreiber, Unicam, ISP und Tuner-Steuerung in e
 
 ### MMAL Rawcam-Komponente
 
-Dies war eine Übergangsoption, bevor der V4L2-Treiber verfügbar war. Die MMAL-Komponente `vc.ril.rawcam` ermöglicht den Empfang der CSI2-Rohdaten auf die gleiche Weise wie der V4L2-Treiber, aber die gesamte Quellkonfiguration muss vom Benutzerland über eine beliebige Schnittstelle durchgeführt werden, die die Quelle benötigt. Die Raspiraw-Anwendung ist auf [github] (https://github.com/raspberrypi/raspiraw) verfügbar. Es verwendet diese Komponente und die Standard-I2C-Registersätze für OV5647, IMX219 und ADV7282M, um Streaming zu unterstützen.
+Dies war eine Übergangsoption, bevor der V4L2-Treiber verfügbar war. Die MMAL-Komponente `vc.ril.rawcam` ermöglicht den Empfang der CSI2-Rohdaten auf die gleiche Weise wie der V4L2-Treiber, aber die gesamte Quellkonfiguration muss vom Benutzerland über eine beliebige Schnittstelle durchgeführt werden, die die Quelle benötigt. Die Raspiraw-Anwendung ist auf [github](https://github.com/raspberrypi/raspiraw) verfügbar. Es verwendet diese Komponente und die Standard-I2C-Registersätze für OV5647, IMX219 und ADV7282M, um Streaming zu unterstützen.
 
 
 ### V4L2
@@ -70,7 +70,7 @@ Der Sensortreiber für einen Kamerasensor ist für die gesamte Konfiguration des
 
 Der IMX219-Treiber ist ein guter Ausgangspunkt, die im 5.4-Kernel gefundene Version findet sich [hier](https://github.com/raspberrypi/linux/blob/rpi-5.4.y/drivers/media/i2c/imx219 .C). Dieser Treiber unterstützt sowohl die 8-Bit- als auch die 10-Bit-Bayer-Auslesung, so dass das Aufzählen von Frame-Formaten und Frame-Größen etwas komplizierter ist.
 
-Sensoren unterstützen im Allgemeinen V4L2-Benutzerkontrollen, die [hier] (https://www.kernel.org/doc/html/latest/userspace-api/media/v4l/control.html) dokumentiert sind. Nicht alle diese Steuerelemente müssen in einem Treiber implementiert werden. Der IMX219-Treiber implementiert nur eine kleine Untermenge, die unten aufgeführt ist und deren Implementierung von der Funktion `imx219_set_ctrl` übernommen wird.
+Sensoren unterstützen im Allgemeinen V4L2-Benutzerkontrollen, die [hier](https://www.kernel.org/doc/html/latest/userspace-api/media/v4l/control.html) dokumentiert sind. Nicht alle diese Steuerelemente müssen in einem Treiber implementiert werden. Der IMX219-Treiber implementiert nur eine kleine Untermenge, die unten aufgeführt ist und deren Implementierung von der Funktion `imx219_set_ctrl` übernommen wird.
 
 - `V4L2_CID_PIXEL_RATE` / `V4L2_CID_VBLANK` / `V4L2_CID_HBLANK`: ermöglicht der Anwendung, die Bildrate einzustellen.
 - `V4L2_CID_EXPOSURE`: setzt die Belichtungszeit in Zeilen. Die Anwendung muss `V4L2_CID_PIXEL_RATE`, `V4L2_CID_HBLANK` und die Framebreite verwenden, um die Zeilenzeit zu berechnen.
@@ -116,7 +116,7 @@ Es gibt 2 Bridge-Chips, die derzeit vom Rasberry Pi Linux-Kernel unterstützt we
 
 *Analoge Geräte ADV728x(A)-M Analoges Video zu CSI2-Brücke*
 
-Diese Chips konvertieren Composite-, S-Video (Y/C) oder Component (YPrPb) Video in eine einspurige CSI-2-Schnittstelle und werden vom [ADV7180 Kernel-Treiber] (https://github.com/raspberrypi/ linux/blob/rpi-5.4.y/drivers/media/i2c/adv7180.c).
+Diese Chips konvertieren Composite-, S-Video (Y/C) oder Component (YPrPb) Video in eine einspurige CSI-2-Schnittstelle und werden vom [ADV7180 Kernel-Treiber](https://github.com/raspberrypi/linux/blob/rpi-5.4.y/drivers/media/i2c/adv7180.c).
 
 Produktdetails zu den verschiedenen Versionen dieses Chips finden Sie auf der Website von Analog Devices.
 
@@ -126,7 +126,7 @@ Aufgrund von fehlendem Code in der aktuellen Core-V4L2-Implementierung schlägt 
 
 Bitte beachten Sie, dass der Empfang von Interlaced-Video nicht unterstützt wird, daher ist die ADV7281(A)-M-Version des Chips von begrenztem Nutzen, da sie nicht über den erforderlichen I2P-Deinterlacing-Block verfügt. Stellen Sie außerdem sicher, dass Sie bei der Auswahl eines Geräts die Option -M angeben. Andernfalls erhalten Sie einen parallelen Ausgangsbus, der nicht an den Raspberry Pi angeschlossen werden kann.
 
-Es sind keine kommerziell erhältlichen Boards bekannt, die diese Chips verwenden, aber dieser Treiber wurde über das Analog Devices [EVAL-ADV7282-M Evaluation Board] (https://www.analog.com/en/design-center/evaluation-hardware .) getestet -und-software/evaluation-boards-kits/EVAL-ADV7282A-M.html)
+Es sind keine kommerziell erhältlichen Boards bekannt, die diese Chips verwenden, aber dieser Treiber wurde über das Analog Devices [EVAL-ADV7282-M Evaluation Board](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-ADV7282A-M.html) getestet.
 
 Dieser Treiber kann mit dem `config.txt` dtoverlay `adv7282m` geladen werden, wenn Sie die Chipvariante `ADV7282-M` verwenden; oder `adv728x-m` mit einem Parameter von entweder `adv7280m=1`, `adv7281m=1` oder `adv7281ma=1`, wenn Sie eine andere Variante verwenden. z.B.
 ```

@@ -92,7 +92,7 @@ Für weitere Informationen laufen
 
 ### Schreiben in die eMMC - Windows
 
-Nachdem `rpiboot` abgeschlossen ist, wird ein neues USB-Massenspeicherlaufwerk in Windows angezeigt. Wir empfehlen, dieser [Anleitung] (../../installation/installing-images/windows.md) zu folgen und Win32DiskImager zu verwenden, um Bilder auf das Laufwerk zu schreiben, anstatt zu versuchen, `/dev/sda` usw. von Cygwin zu verwenden.
+Nachdem `rpiboot` abgeschlossen ist, wird ein neues USB-Massenspeicherlaufwerk in Windows angezeigt. Wir empfehlen, dieser [Anleitung](../../installation/installing-images/windows.md) zu folgen und Win32DiskImager zu verwenden, um Bilder auf das Laufwerk zu schreiben, anstatt zu versuchen, `/dev/sda` usw. von Cygwin zu verwenden.
 
 Stellen Sie sicher, dass J4 (USB SLAVE BOOT ENABLE) / J2 (nRPI_BOOT) deaktiviert ist und/oder nichts an den USB-Slave-Port angeschlossen ist. Das Aus- und Wiedereinschalten der IO-Platine sollte nun dazu führen, dass das Compute Module von eMMC bootet.
 

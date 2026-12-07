@@ -2,7 +2,7 @@
 
 Diese Seite beschreibt die konsolenbasierte Anwendung raspi-config. Wenn Sie den Raspberry Pi-Desktop verwenden, können Sie die grafische Anwendung "Raspberry Pi Configuration" aus dem Menü "Preferences" verwenden, um Ihren Raspberry Pi zu konfigurieren.
 
-`raspi-config` ist das Raspberry Pi-Konfigurationstool, das ursprünglich von [Alex Bradbury] (https://github.com/asb) geschrieben wurde. Es zielt auf Raspberry Pi OS ab.
+`raspi-config` ist das Raspberry Pi-Konfigurationstool, das ursprünglich von [Alex Bradbury](https://github.com/asb) geschrieben wurde. Es zielt auf Raspberry Pi OS ab.
 
 <a name="usage"></a>
 ## Verwendungszweck

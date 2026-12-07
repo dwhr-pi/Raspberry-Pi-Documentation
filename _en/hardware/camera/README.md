@@ -89,3 +89,7 @@ The HQ Camera uses a Hoya CM500 infrared filter. Its transmission characteristic
 
 - Camera Module v2 [PDF](schematics/rpi_SCH_Camera2_2p1.pdf)
 - HQ Camera Module [PDF](schematics/rpi_SCH_HQcamera_1p0.pdf)
+
+## Camera software on current Raspberry Pi OS releases
+
+The earlier development documentation describes the libcamera-apps tools. On current Raspberry Pi OS releases the corresponding tools are called rpicam-apps. Use rpicam-hello for a preview, rpicam-still for a photo, and rpicam-vid for video. The older raspistill and raspivid examples in this handbook apply to the legacy camera stack. [Current Raspberry Pi camera software](https://www.raspberrypi.com/documentation/computers/camera_software.html)

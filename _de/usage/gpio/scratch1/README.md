@@ -297,7 +297,7 @@ Um dieses Board zu verwenden, setzen Sie `AddOn` auf `SenseHAT`.
 
 ### Pi-LITE
 
-Das Pi-LITE-Board bietet eine einfache Anordnung weißer LEDs, die einzeln adressiert oder als Lauftextanzeige, Balkendiagramm oder VU-Meter behandelt werden können. Es funktioniert über den seriellen GPIO-Port und stellt einige interessante Herausforderungen dar, insbesondere das Einrichten der seriellen Verbindung, wie in [RaspberryPi-Spy's Pi-LITE-Anleitung] (http://www.raspberrypi-spy.co.uk/2013/09/) beschrieben. wie-man-das-pi-lite-led-matrix-board einrichtet/).
+Das Pi-LITE-Board bietet eine einfache Anordnung weißer LEDs, die einzeln adressiert oder als Lauftextanzeige, Balkendiagramm oder VU-Meter behandelt werden können. Es funktioniert über den seriellen GPIO-Port und stellt einige interessante Herausforderungen dar, insbesondere das Einrichten der seriellen Verbindung, wie in [RaspberryPi-Spy's Pi-LITE-Anleitung](http://www.raspberrypi-spy.co.uk/2013/09/) beschrieben. wie-man-das-pi-lite-led-matrix-board einrichtet/).
 
 Um dieses Board zu verwenden, setzen Sie `AddOn` auf `PiLite`.
 

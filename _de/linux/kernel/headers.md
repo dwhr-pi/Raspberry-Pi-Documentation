@@ -9,4 +9,4 @@ sudo apt install raspberrypi-kernel-headers
 ```
 Beachten Sie, dass es eine Weile dauern kann, bis dieser Befehl abgeschlossen ist, da viele kleine Dateien installiert werden. Es gibt keine Fortschrittsanzeige.
 
-Wenn eine neue Kernel-Version erstellt wird, benötigen Sie die Header, die dieser Kernel-Version entsprechen. Es kann mehrere Wochen dauern, bis das Repository auf die neueste Kernel-Version aktualisiert ist. In diesem Fall ist es am besten, den Kernel zu klonen, wie im [Build-Abschnitt] (building.md) beschrieben.
+Wenn eine neue Kernel-Version erstellt wird, benötigen Sie die Header, die dieser Kernel-Version entsprechen. Es kann mehrere Wochen dauern, bis das Repository auf die neueste Kernel-Version aktualisiert ist. In diesem Fall ist es am besten, den Kernel zu klonen, wie im [Build-Abschnitt](building.md) beschrieben.

@@ -22,7 +22,7 @@ Eine gute Möglichkeit, ein Bild in regelmäßigen Abständen zu automatisieren,
 crontab -e
 ```
 
-Dies wird entweder fragen, welchen Editor Sie verwenden möchten, oder in Ihrem Standardeditor geöffnet. Sobald Sie die Datei in einem Editor geöffnet haben, fügen Sie die folgende Zeile hinzu, um zu planen, jede Minute ein Bild aufzunehmen (beziehen Sie sich auf das Bash-Skript von der [raspistill-Seite] (raspistill.md)):
+Dies wird entweder fragen, welchen Editor Sie verwenden möchten, oder in Ihrem Standardeditor geöffnet. Sobald Sie die Datei in einem Editor geöffnet haben, fügen Sie die folgende Zeile hinzu, um zu planen, jede Minute ein Bild aufzunehmen (beziehen Sie sich auf das Bash-Skript von der [raspistill-Seite](raspistill.md)):
 
 ```
 * * * * * /home/pi/camera.sh 2>&1

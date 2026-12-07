@@ -57,11 +57,11 @@ Weitere Pinouts und Datenblätter finden Sie bei [Raspberry Pi Pico](pico.md) un
 
 - [rpi_MECH_3aplus](../hardware/raspberrypi/mechanical/rpi_MECH_3aplus.pdf)
 - [rpi_MECH_3aplus_case](../hardware/raspberrypi/mechanical/rpi_MECH_3aplus_case.pdf)
-- [rpi_MECH_3b_1p2](../hardware/raspberrypi/mechanical/rpi_MECH_3b_1p2.pdf)
+- [rpi_MECH_3b_1p2](../hardware/raspberrypi/mechanical/rpi_MECH_3b_1p2.pdf) · [Deutsch](../hardware/pdf-de/rpi_MECH_3b_1p2-de.pdf)
 - [rpi_MECH_3bplus](../hardware/raspberrypi/mechanical/rpi_MECH_3bplus.pdf)
 - [rpi_MECH_3bplus_case](../hardware/raspberrypi/mechanical/rpi_MECH_3bplus_case.pdf)
 - [rpi_MECH_4b_4p0](../hardware/raspberrypi/mechanical/rpi_MECH_4b_4p0.pdf)
-- [rpi_MECH_bplus_1p2](../hardware/raspberrypi/mechanical/rpi_MECH_bplus_1p2.pdf)
+- [rpi_MECH_bplus_1p2](../hardware/raspberrypi/mechanical/rpi_MECH_bplus_1p2.pdf) · [Deutsch](../hardware/pdf-de/rpi_MECH_bplus_1p2-de.pdf)
 - [rpi_MECH_PoEHAT](../hardware/raspberrypi/mechanical/rpi_MECH_PoEHAT.pdf)
 - [rpi_MECH_Zero_1p2](../hardware/raspberrypi/mechanical/rpi_MECH_Zero_1p2.pdf)
 - [rpi_MECH_Zero_1p3](../hardware/raspberrypi/mechanical/rpi_MECH_Zero_1p3.pdf)

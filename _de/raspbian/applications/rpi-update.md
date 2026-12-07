@@ -10,7 +10,7 @@ Das Skript "rpi-update" wird von einem Drittanbieter, "Hexxeh", bereitgestellt u
 
 `rpi-update` lädt die neueste Vorabversion des Linux-Kernels, seine passenden Module, Gerätebaumdateien sowie die neuesten Versionen der VideoCore-Firmware herunter. Anschließend werden diese Dateien an den entsprechenden Stellen auf der SD-Karte installiert und alle früheren Versionen überschrieben.
 
-Alle von `rpi-update` verwendeten Quelldaten stammen aus dem GitHub-Repository https://github.com/Hexxeh/rpi-firmware. Dieses Repository enthält lediglich eine Teilmenge der Daten aus dem [offiziellen Firmware-Repository] (https://github.com/raspberrypi/firmware), da nicht alle Daten aus diesem Repository erforderlich sind.
+Alle von `rpi-update` verwendeten Quelldaten stammen aus dem GitHub-Repository https://github.com/Hexxeh/rpi-firmware. Dieses Repository enthält lediglich eine Teilmenge der Daten aus dem [offiziellen Firmware-Repository](https://github.com/raspberrypi/firmware), da nicht alle Daten aus diesem Repository erforderlich sind.
 
 ## Ausführen von `rpi-update`
 

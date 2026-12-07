@@ -33,6 +33,7 @@ markdown_extensions:
 
 hooks:
   - scripts/shared_assets.py
+  - scripts/navigation.py
 
 extra_css:
   - assets/pi.css

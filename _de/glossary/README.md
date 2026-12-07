@@ -6,7 +6,7 @@
 - **Armv6** - Die Befehlssatzarchitektur, die auf dem ersten Raspberry Pi (Pi 1) und der Pi Zero-Reihe verwendet wird.
 - **Armv7** - Die Befehlssatzarchitektur, die auf der Raspberry Pi 2-Reihe verwendet wird.
 - **Armv8** - Die Befehlssatzarchitektur, die auf der Raspberry Pi 3-Reihe verwendet wird; sehr ähnlich zu Armv7 im 32-Bit-Modus.
-- **balenaEtcher** - Ein grafisches Tool zum [Programmieren von SD-Karten](../installation/installing-images/README.md) bereit zur Verwendung auf unseren Geräten; verfügbar für Linux, Windows und Mac. Jetzt abgelöst von Raspberry Pis eigenem Imaging-Tool, das [hier] (https://www.raspberrypi.org/downloads/) heruntergeladen werden kann.
+- **balenaEtcher** - Ein grafisches Tool zum [Programmieren von SD-Karten](../installation/installing-images/README.md) bereit zur Verwendung auf unseren Geräten; verfügbar für Linux, Windows und Mac. Jetzt abgelöst von Raspberry Pis eigenem Imaging-Tool, das [hier](https://www.raspberrypi.org/downloads/) heruntergeladen werden kann.
 - **Bare Metal** - Programmierung des Raspberry Pi ohne Verwendung eines Betriebssystems.
 - **BCM2835** - Der SoC, der auf dem Raspberry Pi 1, Compute Module 1 und Raspberry Pi Zero verwendet wird; siehe unsere [offizielle Dokumentation](../hardware/raspberrypi/bcm2835/README.md).
 - **BCM2836** - Der SoC, der auf dem ursprünglichen Raspberry Pi 2 verwendet wurde; siehe unsere [offizielle Dokumentation](../hardware/raspberrypi/bcm2836/README.md).

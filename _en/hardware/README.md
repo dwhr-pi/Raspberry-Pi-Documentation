@@ -8,6 +8,7 @@ Technical information about Raspberry Pi hardware, including official add-ons an
 - [Raspberry Pi Pico, Pico W and Pico 2](pico.md)
 - [Raspberry Pi – schematics, datasheets and interfaces](raspberrypi/README.md)
 - [Camera Module](camera/README.md)
+- [Build HAT for motors and sensors](build-hat.md)
 - [Compute Module](computemodule/README.md)
 - [Datasheets, drawings and compliance documents](technical-pdfs.md)
 - [General HAT information](https://github.com/raspberrypi/hats/blob/master/README.md) (Links to our HAT github repository)
