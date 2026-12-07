@@ -1,11 +1,16 @@
-site_name: Pi Docs
+site_name: Raspberry PI Docs
 site_description: Deutsch-englische Raspberry-Pi-Dokumentation
 site_url: http://127.0.0.1:18437/
+repo_name: Raspberry-Pi-Documentation
+repo_url: https://github.com/dwhr-pi/Raspberry-Pi-Documentation
+edit_uri: ""
+copyright: 'Made for <a href="https://www.raspberrypi.org/">Raspberry Pi Foundation</a>'
 docs_dir: _de
 site_dir: _build/de
 
 theme:
   name: material
+  custom_dir: overrides
   language: de
   logo: assets/raspberry-pi-logo-white.svg
   favicon: assets/raspberry-pi-logo.svg
@@ -13,6 +18,7 @@ theme:
   features:
     - content.code.copy
     - navigation.indexes
+    - navigation.tabs
     - navigation.top
     - search.highlight
 
@@ -39,6 +45,7 @@ extra_css:
   - assets/pi.css
 
 extra:
+  generator: false
   alternate:
     - name: Deutsch
       link: /

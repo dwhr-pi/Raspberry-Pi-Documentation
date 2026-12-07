@@ -1,4 +1,4 @@
-# Pi Docs
+# Raspberry PI Docs
 
 [Raspberry Pi 5 und neuere Modelle](hardware/models.md){ .md-button .md-button--primary }
 [Einrichtung und erster Start](setup/README.md){ .md-button }

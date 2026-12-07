@@ -1,24 +1,64 @@
-# Pi Docs
+<p align="center">
+  <img src="shared/assets/raspberry-pi-logo.svg" alt="Raspberry-Pi-Logo" width="120" height="120">
+</p>
 
-Raspberry-Pi-Handbuch auf Deutsch und Englisch mit älteren Anleitungen und einer Übersicht für Raspberry Pi 5, Pi 500, Pi 500+ und Compute Module 5.
+<h1 align="center">Raspberry PI Docs</h1>
 
-## Vorschau in Ubuntu oder WSL starten
+<p align="center">
+  <strong>Raspberry-Pi-Dokumentation auf Deutsch und Englisch</strong><br>
+  <a href="_de/index.md">Deutsche Quellen</a> · <a href="_en/index.md">English sources</a> · <a href="#english">English setup instructions</a>
+</p>
 
-Öffne das Projektverzeichnis in Ubuntu. Falls das Python-Modul für virtuelle Umgebungen fehlt, installiere zuerst das Ubuntu-Paket `python3-venv`.
+## Einführung
+
+Mit dem lokalen MkDocs-Server kannst du beide Sprachfassungen im Browser lesen und durchsuchen. Die Vorschau zeigt auch Navigation, Inhaltsverzeichnisse und kopierbare Codeblöcke. Zum Bearbeiten öffnest du die Markdown-Dateien in deinem Editor und prüfst das Ergebnis im Browser.
+
+## Snapshot
+
+![Deutsche Startseite von Raspberry PI Docs mit Themenreitern, Sprachauswahl und einem Bild des Raspberry Pi 5](.github/images/raspberry-pi-docs-preview.png)
+
+## Lokalen Markdown-Server installieren
+
+Die folgenden Befehle sind für **Ubuntu oder WSL mit Ubuntu**. Installiere zuerst Git, Python und die Unterstützung für virtuelle Python-Umgebungen.
+
+```sh
+sudo apt update
+sudo apt install git python3 python3-venv
+```
+
+Wenn du bereits eine Arbeitskopie hast, wechsle in ihr Projektverzeichnis. Für eine neue Arbeitskopie führe diese Befehle aus.
+
+```sh
+git clone https://github.com/dwhr-pi/Raspberry-Pi-Documentation.git
+cd Raspberry-Pi-Documentation
+```
+
+Lege im Projektverzeichnis eine virtuelle Umgebung an und installiere MkDocs und das Theme.
 
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
+```
+
+## Vorschau starten und Dokumentation bearbeiten
+
+```sh
 .venv/bin/python scripts/serve.py
 ```
 
-Der Server baut beide Sprachfassungen und lauscht lokal auf Port **18437**. Öffne [Deutsch](http://127.0.0.1:18437/) oder [English](http://127.0.0.1:18437/en/). Die Sprachauswahl steht neben der Suche. Mit `Ctrl+C` beendest du die Vorschau. Starte sie nach Änderungen neu. Für einen anderen freien Port verwende beispielsweise `.venv/bin/python scripts/serve.py --port 18438`.
+Sobald im Terminal die Adresse erscheint, öffne [Deutsch](http://127.0.0.1:18437/) oder [English](http://127.0.0.1:18437/en/). Die Sprachauswahl steht neben der Suche. Beide Fassungen laufen auf Port **18437** und sind nur lokal erreichbar.
 
-Die Markdown-Quellen liegen in [`_de`](_de/index.md) und [`_en`](_en/index.md). Beide greifen auf Bilder und Downloads in [`shared`](shared/) zu. Die Ordnerstruktur der historischen Kapitel wurde innerhalb der Sprachordner beibehalten.
+- Deutsche Seiten bearbeitest du in [`_de`](_de/index.md), englische in [`_en`](_en/index.md).
+- Bilder und Downloads für beide Fassungen liegen in [`shared`](shared/).
+- Nach einer Änderung beendest du den Server mit `Ctrl+C` und startest ihn mit demselben Befehl neu. So werden beide Fassungen aus den aktuellen Dateien gebaut.
 
-## Start the preview
+Falls der Standardport belegt ist, starte den Server auf einem anderen freien Port, etwa mit `.venv/bin/python scripts/serve.py --port 18438`. Verwende dann diesen Port in beiden Browseradressen.
 
-Run the three commands above from the project directory using Ubuntu or WSL. The first run creates a virtual environment and installs MkDocs. Open the [English edition](http://127.0.0.1:18437/en/) once both builds finish. Use the header to change languages. Restart the preview to pick up edits.
+## English
+
+In Ubuntu or WSL, install `git`, `python3` and `python3-venv`. Clone this repository or open your existing checkout. From the project directory, create a virtual environment with `python3 -m venv .venv`, then install the dependencies with `.venv/bin/python -m pip install -r requirements.txt`.
+
+Run `.venv/bin/python scripts/serve.py` and wait for the local address to appear. Open the [English edition](http://127.0.0.1:18437/en/) or the [German edition](http://127.0.0.1:18437/). Read and search in the browser, then edit the Markdown in [`_en`](_en/index.md) or [`_de`](_de/index.md) using your editor. Press `Ctrl+C` and start the server again to rebuild both editions after edits.
 
 ## Quellen und Lizenz
 

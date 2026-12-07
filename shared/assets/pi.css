@@ -10,6 +10,31 @@
   border-bottom: 3px solid #6fae70;
 }
 
+@media screen and (min-width: 76.25em) {
+  .md-header {
+    border-bottom: 0;
+  }
+
+  .md-tabs {
+    border-bottom: 3px solid #6fae70;
+  }
+
+  .md-tabs__item--active .md-tabs__link {
+    box-shadow: 0 2px var(--md-primary-bg-color);
+    padding-bottom: .28rem;
+  }
+}
+
+.md-footer-meta {
+  background-color: var(--md-primary-fg-color);
+  border-top: 3px solid #6fae70;
+}
+
+.md-footer-meta .md-copyright,
+.md-footer-meta .md-copyright a {
+  color: var(--md-primary-bg-color);
+}
+
 .md-header .md-select > button {
   display: inline-flex;
   align-items: center;

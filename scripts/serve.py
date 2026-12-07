@@ -25,7 +25,7 @@ def main():
                     cwd=project,
                     check=True,
                 )
-            print(f"Pi Docs: http://127.0.0.1:{server.server_port}/", flush=True)
+            print(f"Raspberry PI Docs: http://127.0.0.1:{server.server_port}/", flush=True)
             try:
                 server.serve_forever()
             except KeyboardInterrupt:

@@ -1,6 +1,10 @@
 """Use readable section names for the existing documentation directories."""
 
+from collections import defaultdict
+
+from mkdocs.structure.files import file_sort_key
 from mkdocs.structure.nav import Section
+from mkdocs.utils import nest_paths
 
 
 COMMON = {
@@ -45,6 +49,37 @@ ENGLISH = {
     "keyboard mouse": "Keyboard and mouse",
     "mechanical": "Mechanical drawings",
 }
+
+
+def on_files(files, *, config):
+    """Group the generated chapter tree under a small set of topic tabs."""
+    chapters = defaultdict(list)
+    for file in sorted(files.documentation_pages(), key=file_sort_key):
+        if file.inclusion.is_in_nav():
+            chapters[file.src_uri.split("/", 1)[0]].append(file.src_uri)
+
+    def take(*names):
+        return [path for name in names for path in chapters.pop(name, [])]
+
+    home = nest_paths(take("index.md", "setup", "installation"))
+    hardware = nest_paths(take("hardware"))
+    software = nest_paths(take("raspbian", "usage", "linux"))
+    network = nest_paths(take("remote-access", "configuration"))
+    community_paths = take(
+        "community.md", "faqs", "glossary", "CONTRIBUTING.md", "using-github.md",
+        "archive", "LICENCE.md",
+    )
+    community = nest_paths(community_paths + take(*chapters))
+
+    german = config.theme["language"] == "de"
+    config.nav = [
+        {"Heim" if german else "Home": home},
+        *hardware,
+        {"System & Software" if german else "OS & Software": software},
+        {"Netzwerk & Fernzugriff" if german else "Networking & Remote Access": network},
+        {"Gemeinschaft" if german else "Community": community},
+    ]
+    return files
 
 
 def on_nav(nav, *, config, files):
