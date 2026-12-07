@@ -1,10 +1,10 @@
 # Flashen des Compute Module eMMC
 
-Das Rechenmodul verfügt über ein integriertes eMMC-Gerät, das an die primäre SD-Kartenschnittstelle angeschlossen ist. In dieser Anleitung wird erläutert, wie Sie Daten mithilfe eines Compute Module IO-Boards in den eMMC-Speicher schreiben.
+Das Compute Module verfügt über ein integriertes eMMC-Gerät, das an die primäre SD-Kartenschnittstelle angeschlossen ist. In dieser Anleitung wird erläutert, wie Sie Daten mithilfe eines Compute Module IO-Boards in den eMMC-Speicher schreiben.
 
-Bitte lesen Sie auch den Abschnitt in den [Datenblätter des Rechenmoduls](datasheet.md)
+Bitte lesen Sie auch den Abschnitt in den [Datenblätter des Compute Module](datasheet.md)
 
-## Schritte zum Flashen der eMMC auf einem Rechenmodul
+## Schritte zum Flashen der eMMC auf einem Compute Module
 
 Um das Compute Module eMMC zu flashen, benötigen Sie entweder ein Linux-System (ein Raspberry Pi wird empfohlen, oder Ubuntu auf einem PC) oder ein Windows-System (Windows 10 wird empfohlen). Für BCM2837 (CM3) wurde ein Fehler behoben, der den Mac betraf, so dass dies auch funktioniert.
 
@@ -26,17 +26,17 @@ Bitte stellen Sie sicher, dass Sie nicht auf USB-Geräte schreiben, während das
 1. Führen Sie nach Abschluss der Treiberinstallation das zuvor installierte Tool „RPiBoot.exe“ aus.
 1. Nach einigen Sekunden erscheint das Compute Module eMMC unter Windows als Diskette (USB-Massenspeichergerät).
 
-### Einrichten der E/A-Platine des Rechenmoduls
+### Einrichten der E/A-Platine des Compute Module
 
-### Rechenmodul 4
-Stellen Sie sicher, dass das Rechenmodul korrekt auf der E/A-Platine installiert ist. Es sollte flach auf dem IO-Board aufliegen.
+### Compute Module 4
+Stellen Sie sicher, dass das Compute Module korrekt auf der E/A-Platine installiert ist. Es sollte flach auf dem IO-Board aufliegen.
 
 * Stellen Sie sicher, dass `nRPI_BOOT`, das J2 (`disable eMMC Boot`) auf der IO-Platine ist, auf die Position 'EN' gesetzt ist.
 * Verwenden Sie ein Micro-USB-Kabel, um den Micro-USB-Slave-Port J11 auf der IO-Platine mit dem Hostgerät zu verbinden.
 * Noch nicht einschalten.
 
-### Rechenmodul 1..3
-Stellen Sie sicher, dass das Rechenmodul selbst korrekt auf der E/A-Platine installiert ist. Es sollte parallel zur Platine liegen, wobei die Rastklammern eingerastet sind.
+### Compute Module 1..3
+Stellen Sie sicher, dass das Compute Module selbst korrekt auf der E/A-Platine installiert ist. Es sollte parallel zur Platine liegen, wobei die Rastklammern eingerastet sind.
 
 * Stellen Sie sicher, dass J4 (USB SLAVE BOOT ENABLE) auf die Position 'EN' eingestellt ist.
 * Verwenden Sie ein Micro-USB-Kabel, um den Micro-USB-Slave-Port J15 auf der IO-Platine mit dem Hostgerät zu verbinden.
@@ -83,7 +83,7 @@ Führen Sie das `usbboot`-Tool aus und es wird auf eine Verbindung warten:
 sudo ./rpiboot
 ```
 
-Stecken Sie nun den Host-Rechner in den USB-Slave-Port des Compute Module IO-Boards und schalten Sie das CMIO-Board ein. Das `rpiboot`-Tool erkennt das Compute-Modul und sendet Boot-Code, um den Zugriff auf die eMMC zu ermöglichen.
+Stecken Sie nun den Host-Rechner in den USB-Slave-Port des Compute Module IO-Boards und schalten Sie das CMIO-Board ein. Das `rpiboot`-Tool erkennt das Compute Module und sendet Boot-Code, um den Zugriff auf die eMMC zu ermöglichen.
 
 Für weitere Informationen laufen
 ```

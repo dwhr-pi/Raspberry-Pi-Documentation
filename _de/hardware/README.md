@@ -4,9 +4,12 @@ Technische Informationen zur Raspberry Pi-Hardware, einschließlich offizieller 
 
 ## Inhalt
 
-- [Raspberry Pi](raspberrypi/README.md)
+- [Modelle im Vergleich: Raspberry Pi 1 bis 5, Zero und Tastaturcomputer](models.md)
+- [Raspberry Pi Pico, Pico W und Pico 2](pico.md)
+- [Raspberry Pi – Schaltpläne, Datenblätter und Schnittstellen](raspberrypi/README.md)
 - [Kameramodul](camera/README.md)
-- [Rechenmodul](computemodule/README.md)
+- [Compute Module – eingebettete Raspberry-Pi-Module](computemodule/README.md)
+- [Datenblätter, Zeichnungen und Konformitätsunterlagen](technical-pdfs.md)
 - [Allgemeine HAT-Informationen](https://github.com/raspberrypi/hats/blob/master/README.md) (Links zu unserem HAT-Github-Repository)
 - [Sense-HAT](sense-hat/README.md)
 - [TV HAT](tv-hat/README.md)

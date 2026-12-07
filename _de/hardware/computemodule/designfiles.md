@@ -1,4 +1,4 @@
-# Designdaten der E/A-Platine des Rechenmoduls und der Kamera-/Anzeigeadapterplatine
+# Designdaten der E/A-Platine des Compute Module und der Kamera-/Anzeigeadapterplatine
 
 Designdaten für das Compute Module 4 IO-Board finden Sie in dessen Datenblatt:
 

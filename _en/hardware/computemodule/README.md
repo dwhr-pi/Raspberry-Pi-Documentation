@@ -1,5 +1,16 @@
 # Compute Module
 
+A **Compute Module** is an embedded Raspberry Pi intended for a compatible carrier board. The carrier provides power and exposes interfaces.
+
+| Generation | Models and form factor |
+| --- | --- |
+| Compute Module 1 | BCM2835, SO-DIMM form factor |
+| Compute Module 3 and 3+ | BCM2837 family, SO-DIMM form factor; eMMC or Lite variants |
+| Compute Module 4 and 4S | BCM2711; CM4 uses two 100-pin connectors, CM4S uses the SO-DIMM form factor |
+| Compute Module 5 | BCM2712, two 100-pin connectors, with or without eMMC |
+
+Check pin assignments and power requirements in the [official Compute Module guide](https://www.raspberrypi.com/documentation/computers/compute-module.html) before installing a module on an existing carrier board.
+
 Embedded Raspberry Pi.
 
 - [Datasheet](datasheet.md)

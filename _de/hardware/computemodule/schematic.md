@@ -1,4 +1,4 @@
-# Compute-Modul und zugehörige Schaltpläne
+# Compute Module und zugehörige Schaltpläne
 
 Beachten Sie, dass für das Compute Module 4 keine Schaltpläne verfügbar sind, jedoch für das IO-Board.
 
