@@ -1,0 +1,63 @@
+.md-header__inner.has-history .md-header__title {
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 45%;
+}
+
+.md-header__inner.has-history .md-header__topic:first-child {
+  position: relative;
+}
+
+.docs-history {
+  display: flex;
+  align-items: center;
+  flex: none;
+  margin-inline: auto;
+  gap: .125rem;
+}
+
+.docs-history button,
+.bar .theme-toggle {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: 0;
+  border-radius: .25rem;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.docs-history button:hover,
+.bar .theme-toggle:hover {
+  background: rgba(127, 127, 127, .22);
+}
+
+.docs-history button:focus-visible,
+.bar .theme-toggle:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -2px;
+}
+
+.docs-history svg,
+.bar .theme-toggle svg {
+  width: 1.15rem;
+  height: 1.15rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+@media (max-width: 600px) {
+  .docs-history {
+    gap: 0;
+  }
+
+  .docs-history button {
+    width: 1.65rem;
+  }
+}

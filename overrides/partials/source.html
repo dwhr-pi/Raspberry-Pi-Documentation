@@ -1,0 +1,14 @@
+{% import "partials/language.html" as lang with context %}
+{% set reference_label = "Offizielle Raspberry Pi-Dokumentation" if config.theme.language == "de" else "Official Raspberry Pi documentation" %}
+<div class="docs-source-links">
+  <a href="{{ config.repo_url }}" title="{{ lang.t('source') }}" class="md-source" data-md-component="source">
+    <div class="md-source__icon md-icon">
+      {% set icon = config.theme.icon.repo or "fontawesome/brands/git-alt" %}
+      {% include ".icons/" ~ icon ~ ".svg" %}
+    </div>
+    <div class="md-source__repository">{{ config.repo_name }}</div>
+  </a>
+  <a class="md-icon docs-reference-link" href="{{ config.extra.reference_url }}" title="{{ reference_label }}" aria-label="{{ reference_label }}">
+    {% include ".icons/material/book-open-variant.svg" %}
+  </a>
+</div>

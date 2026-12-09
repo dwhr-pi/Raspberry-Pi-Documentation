@@ -1,8 +1,18 @@
 {% extends "base.html" %}
 
+{% block announce %}
+  {% if config.theme.language == "en" %}
+    <a class="support-banner-link" href="{{ 'contribute/' | url }}#support-financially">Learn how you can support and contribute to Raspberry PI Docs <span class="twemoji" aria-hidden="true">{% include ".icons/fontawesome/regular/heart.svg" %}</span></a>
+  {% else %}
+    <a class="support-banner-link" href="{{ 'contribute/' | url }}#finanziell-unterstutzen">Erfahren Sie, wie Sie Raspberry PI Docs unterstützen und dazu beitragen können <span class="twemoji" aria-hidden="true">{% include ".icons/fontawesome/regular/heart.svg" %}</span></a>
+  {% endif %}
+{% endblock %}
+
 {% block htmltitle %}
   {% if page and page.file.src_uri == "index.md" %}
     <title>{{ config.site_name | e }}</title>
+  {% elif page and page.file.src_uri in ("remote-access/README.md", "community.md") %}
+    <title>{{ page.title | striptags | e }}</title>
   {% else %}
     {{ super() }}
   {% endif %}

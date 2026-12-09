@@ -1,4 +1,4 @@
-# Fernzugriff
+# Netzwerk & Fernzugriff { #fernzugriff }
 
 Manchmal müssen Sie auf einen Raspberry Pi zugreifen, ohne ihn an einen Monitor anzuschließen. Vielleicht ist der Pi in so etwas wie einen Roboter eingebettet, oder Sie möchten möglicherweise einige Informationen von ihm an anderer Stelle anzeigen. Vielleicht haben Sie einfach keinen Ersatzmonitor! Weitere Informationen zum Remote-Zugriff auf Ihren Raspberry Pi finden Sie hier.
 

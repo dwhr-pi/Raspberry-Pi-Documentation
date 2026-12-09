@@ -32,6 +32,7 @@ theme:
     - content.code.copy
     - navigation.indexes
     - navigation.tabs
+    - navigation.footer
     - navigation.top
     - search.highlight
 
@@ -55,10 +56,25 @@ hooks:
   - scripts/navigation.py
 
 extra_css:
-  - assets/pi.css
+  - assets/pi.css?v=scroll-support
+  - assets/history.css
+
+extra_javascript:
+  - assets/history.js
 
 extra:
+  reference_url: https://www.raspberrypi.com/documentation/
   generator: false
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/raspberrypi
+      name: Raspberry Pi on GitHub
+    - icon: material/home
+      link: https://www.raspberrypi.com/
+      name: Raspberry Pi
+    - icon: material/forum
+      link: https://forums.raspberrypi.com/
+      name: Raspberry Pi Forums
   alternate:
     - name: Deutsch
       link: /

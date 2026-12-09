@@ -61,20 +61,21 @@ def on_files(files, *, config):
     def take(*names):
         return [path for name in names for path in chapters.pop(name, [])]
 
-    home = [{"Start": path} for path in take("index.md")]
-    home.extend(nest_paths(take("setup", "installation")))
+    german = config.theme["language"] == "de"
+    home_label = "Start" if german else "Home"
+    home = [{home_label: path} for path in take("index.md")]
+    home.extend(nest_paths(take("setup", "installation", "contribute.md")))
     hardware = nest_paths(take("hardware"))
     software = nest_paths(take("raspbian", "usage", "linux"))
     network = nest_paths(take("remote-access", "configuration"))
     community_paths = take(
-        "community.md", "contribute.md", "faqs", "glossary", "CONTRIBUTING.md", "using-github.md",
+        "community.md", "faqs", "glossary", "CONTRIBUTING.md", "using-github.md",
         "archive", "LICENCE.md",
     )
     community = nest_paths(community_paths + take(*chapters))
 
-    german = config.theme["language"] == "de"
     config.nav = [
-        {"Start": home},
+        {home_label: home},
         *hardware,
         {"System & Software" if german else "OS & Software": software},
         {"Netzwerk & Fernzugriff" if german else "Networking & Remote Access": network},
