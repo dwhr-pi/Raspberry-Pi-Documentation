@@ -8,6 +8,7 @@ Manchmal müssen Sie auf einen Raspberry Pi zugreifen, ohne ihn an einen Monitor
     - So finden Sie die IP-Adresse Ihres Raspberry Pi, um sich damit zu verbinden
 - [Zugang über das Internet](access-over-Internet/README.md)
     - Fernzugriff auf den Pi über das Internet durch Konfigurieren der Portweiterleitung oder Verwenden eines Drittanbieterdienstes
+- [Raspberry Pi Connect](connect.md)
 - [VNC](vnc/README.md)
     - Fernzugriff auf die grafische Benutzeroberfläche des Pi, angezeigt in einem Fenster auf einem anderen Computer
 - [SSH](ssh/README.md)

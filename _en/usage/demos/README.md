@@ -1,6 +1,6 @@
-# THIS PAGE IS NOW DEPRECATED
-
 # Demo programs
+
+**Historical instructions.** The examples under `/opt/vc/src/hello_pi` came with the legacy Raspberry Pi graphics and multimedia stack. Raspberry Pi has archived the [Userland libraries](https://github.com/raspberrypi/userland). The path and libraries cannot be assumed to exist on current Raspberry Pi OS installations.
 
 Here are some example programs to demonstrate the Pi's capabilities. Note that not all the demo applications will run on a Pi 4 due to the way the new 3D libraries work; the non-working ones will report an error message if run on a Pi 4. 
 

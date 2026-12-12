@@ -9,6 +9,10 @@ This edition brings together the German and English guides and adds information 
 
 The original documentation was written by the [Raspberry Pi Foundation](https://www.raspberrypi.org/) with community contributions.
 
+[AI on Raspberry Pi](ai/index.md) · [Current topics](updates.md)
+
+[Raspberry Pi Learning Resources](learning-resources.md){ .md-button }
+
 ## Contents
 
 - [Setup / Quickstart](setup/README.md)

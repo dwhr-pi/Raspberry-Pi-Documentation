@@ -1,6 +1,6 @@
-# DIESE SEITE IST JETZT VERALTET
-
 # Hallo Audio
+
+**Historische Anleitung.** Diese Demo gehört zu den [`hello_pi`-Beispielen](README.md) für den früheren Raspberry-Pi-Software-Stack.
 
 Diese Demo demonstriert nur die Audioausgabe. Es spielt eine Sinuswelle, die eine Art „WOO WOO WOO“-Sound erzeugt.
 

@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Raspberry-Pi-Dokumentation auf Deutsch und Englisch</strong><br>
-  <a href="_de/index.md">Deutsche Quellen</a> · <a href="_en/index.md">English sources</a> · <a href="#english">English setup instructions</a>
+  <a href="_de/index.md">Deutsche Quellen</a> · <a href="_en/index.md">English sources</a> · <a href="readme-en.md">English setup instructions</a>
 </p>
 
 ## Einführung
@@ -56,9 +56,15 @@ Falls der Standardport belegt ist, starte den Server auf einem anderen freien Po
 
 ## English
 
-In Ubuntu or WSL, install `git`, `python3` and `python3-venv`. Clone this repository or open your existing checkout. From the project directory, create a virtual environment with `python3 -m venv .venv`, then install the dependencies with `.venv/bin/python -m pip install -r requirements.txt`.
+[English setup instructions](readme-en.md)
 
-Run `.venv/bin/python scripts/serve.py` and wait for the local address to appear. Open the [English edition](http://127.0.0.1:18437/en/) or the [German edition](http://127.0.0.1:18437/). Read and search in the browser, then edit the Markdown in [`_en`](_en/index.md) or [`_de`](_de/index.md) using your editor. Press `Ctrl+C` and start the server again to rebuild both editions after edits.
+## Neue Themen
+
+Unter [KI auf dem Raspberry Pi](_de/ai/index.md) findest du KI-Beschleuniger, Kamera-Inferenz und lokale Sprachmodelle. Die [Übersicht aktueller Themen](_de/updates.md) behandelt weitere Hardware, Systemsoftware und Dienste.
+
+## Lernprojekte
+
+Die [Raspberry Pi Learning Resources](_de/learning-resources.md) bieten eine thematische Auswahl von Projekten mit Hinweisen zur Sprache und direkten Links zu den GitHub-Quellen.
 
 ## Mitwirken
 
@@ -68,7 +74,7 @@ Im [Mitmach-Leitfaden](CONTRIBUTING.md) findest du den Ablauf für Fehlerbericht
 
 ## Quellen und Lizenz
 
-Die historischen Texte gehen auf die [Raspberry Pi Documentation](https://github.com/raspberrypi/documentation) zurück. Die Angaben zu neueren Modellen basieren auf der aktuellen offiziellen Hardware-Dokumentation. Die Projektlizenz steht in [LICENCE.md](LICENCE.md).
+Die historischen Texte gehen auf die [Raspberry Pi Documentation](https://github.com/raspberrypi/documentation) zurück. Die Angaben zu neueren Modellen basieren auf der aktuellen offiziellen Hardware-Dokumentation. Die Projektlizenz steht in [LICENCE-de.md](LICENCE-de.md).
 
 
 ## Weitere Linux-Wissensquellen

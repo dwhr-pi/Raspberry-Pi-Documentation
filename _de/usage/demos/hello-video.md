@@ -1,6 +1,6 @@
-# DIESE SEITE IST JETZT VERALTET
+# Hallo Video
 
-# Hallo-Video
+**Historische Anleitung.** Diese Demo gehört zu den [`hello_pi`-Beispielen](README.md) für den früheren Raspberry-Pi-Software-Stack.
 
 Dadurch wird ein 15 Sekunden langer Videoclip in Full HD 1080p ohne Ton abgespielt. Die Absicht hier ist es, die Video-Decodierungs- und -Wiedergabefähigkeit zu demonstrieren. Sie werden sehen, dass das Video sehr flüssig ist!
 

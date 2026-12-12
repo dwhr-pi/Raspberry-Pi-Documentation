@@ -1,4 +1,4 @@
-# Heim
+# Home
 
 Wenn Sie sich bei einem Pi anmelden und ein Terminalfenster öffnen oder über die Befehlszeile anstelle der grafischen Benutzeroberfläche booten, starten Sie in Ihrem Home-Ordner; diese befindet sich unter `/home/pi`, vorausgesetzt Ihr Benutzername ist `pi`.
 

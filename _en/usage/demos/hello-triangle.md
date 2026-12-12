@@ -1,6 +1,6 @@
-# THIS PAGE IS NOW DEPRECATED
+# Hello triangle
 
-# Hello Triangle
+**Historical instructions.** This demo is one of the [`hello_pi` examples](README.md) for the legacy Raspberry Pi software stack.
 
 This displays a spinning cube with different images on each side. This is intended to demonstrate OpenGL ES rendering. OpenGL is an open-source programming library for working with 3D graphics.
 

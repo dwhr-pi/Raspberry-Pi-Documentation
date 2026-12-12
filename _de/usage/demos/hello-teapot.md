@@ -1,6 +1,6 @@
-# DIESE SEITE IST JETZT VERALTET
-
 # Hallo Teekanne
+
+**Historische Anleitung.** Diese Demo gehört zu den [`hello_pi`-Beispielen](README.md) für den früheren Raspberry-Pi-Software-Stack.
 
 Dies zeigt eine sich drehende Teekanne, auf deren Oberfläche der Videoclip von `hello_video` texturiert ist. Es ist ziemlich beeindruckend! Sie erkennen das Teekannenmodell vielleicht, wenn Sie mit einer Software namens [Blender](https://en.wikipedia.org/wiki/Blender_(software)) vertraut sind. Dies demonstriert OpenGL ES-Rendering und Videodekodierung/-wiedergabe gleichzeitig.
 

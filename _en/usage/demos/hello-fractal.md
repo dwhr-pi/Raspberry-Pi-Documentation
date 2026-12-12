@@ -1,6 +1,6 @@
-# THIS PAGE IS NOW DEPRECATED
+# Hello fractal
 
-# Hello Fractal
+**Historical instructions.** This demo is one of the [`hello_pi` examples](README.md) for the legacy Raspberry Pi software stack.
 
 This one displays two superimposed fractals, one on top of the other. You can move the mouse to change the shape of the fractal in real time. This is also intended to demonstrate OpenGL ES rendering. Some of you may recognise that this is the [Mandelbrot fractal](https://en.wikipedia.org/wiki/Mandelbrot_set).
 

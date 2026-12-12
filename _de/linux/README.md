@@ -30,9 +30,11 @@ Erklärung einiger grundlegender Linux-Nutzung und Befehle, um den Pi zu umgehen
         - Konfiguration von systemd-Diensten zum Starten von Skripten beim Booten
     - [rc.local](usage/rc-local.md)
         - Konfiguration der Initialisierung
+    - [NPM](usage/NPM/README.md)
 - [Software](software/README.md)
     - [libcamera](software/libcamera/README.md)
         - Installation und Verwendung der libcamera-Software
+        - [CSI-2-Kameras und Bridge-Chips](software/libcamera/csi-2-usage.md)
     - [APT](software/apt.md)
         - Software mit APT . installieren
     - [Python](software/python.md)

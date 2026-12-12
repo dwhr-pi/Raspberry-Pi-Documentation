@@ -1,6 +1,6 @@
-# DIESE SEITE IST JETZT VERALTET
-
 # Hallo Dreieck
+
+**Historische Anleitung.** Diese Demo gehört zu den [`hello_pi`-Beispielen](README.md) für den früheren Raspberry-Pi-Software-Stack.
 
 Dies zeigt einen sich drehenden Würfel mit unterschiedlichen Bildern auf jeder Seite. Dies soll das Rendern von OpenGL ES demonstrieren. OpenGL ist eine Open-Source-Programmierbibliothek für die Arbeit mit 3D-Grafiken.
 

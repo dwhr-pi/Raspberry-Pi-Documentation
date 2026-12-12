@@ -1,6 +1,6 @@
-# DIESE SEITE IST JETZT VERALTET
+# Hallo Welt
 
-# Hallo Welt-Demo
+**Historische Anleitung.** Diese Demo gehört zu den [`hello_pi`-Beispielen](README.md) für den früheren Raspberry-Pi-Software-Stack.
 
 Lassen Sie uns zunächst einen kurzen Test durchführen, um sicherzustellen, dass der vorherige Kompilierungsschritt korrekt funktioniert hat. Dieses ziemlich langweilige Programm zeigt nur den Text „Hallo Welt!“ an, aber wenn es richtig funktioniert, wissen wir, dass alle anderen Demos auch funktionieren sollten, und wir können interessantere Programme zum Laufen bringen.
 

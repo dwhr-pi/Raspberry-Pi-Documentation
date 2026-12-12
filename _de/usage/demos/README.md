@@ -1,6 +1,6 @@
-# DIESE SEITE IST JETZT VERALTET
-
 # Demoprogramme
+
+**Historische Anleitung.** Die Beispiele unter `/opt/vc/src/hello_pi` stammen aus dem alten Raspberry-Pi-Grafik- und Multimedia-Stack. Raspberry Pi hat die zugehörigen [Userland-Bibliotheken](https://github.com/raspberrypi/userland) archiviert. Der Pfad und die Bibliotheken werden bei heutigen Raspberry-Pi-OS-Installationen nicht vorausgesetzt.
 
 Hier sind einige Beispielprogramme, um die Fähigkeiten des Pi zu demonstrieren. Beachten Sie, dass aufgrund der Funktionsweise der neuen 3D-Bibliotheken nicht alle Demoanwendungen auf einem Pi 4 ausgeführt werden können. die nicht funktionierenden melden eine Fehlermeldung, wenn sie auf einem Pi 4 ausgeführt werden.
 

@@ -7,7 +7,7 @@ Explanation of some fundamental Linux usage, and commands for getting around the
 - [Filesystem](filesystem/README.md)
     - [Home](filesystem/home.md)
         - Your user's home folder on the Pi, where you keep your files
-    - [Whole File system](filesystem/whole-filesystem.md)
+    - [Whole file system](filesystem/whole-filesystem.md)
         - The rest of the Linux file system
     - [Backup](filesystem/backup.md)
         - Backing up your files and your operating system image
@@ -30,9 +30,11 @@ Explanation of some fundamental Linux usage, and commands for getting around the
         - Configuration of systemd services to start scripts at booting
     - [rc.local](usage/rc-local.md)
         - Configuration of initialisation
+    - [NPM](usage/NPM/README.md)
 - [Software](software/README.md)
     - [libcamera](software/libcamera/README.md)
         - Installing and using the libcamera software
+        - [CSI-2 cameras and bridge chips](software/libcamera/csi-2-usage.md)
     - [APT](software/apt.md)
         - Installing software with APT
     - [Python](software/python.md)

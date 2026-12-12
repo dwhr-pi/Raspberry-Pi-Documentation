@@ -1,6 +1,6 @@
-# THIS PAGE IS NOW DEPRECATED
-
 # Hello video
+
+**Historical instructions.** This demo is one of the [`hello_pi` examples](README.md) for the legacy Raspberry Pi software stack.
 
 This will play a 15 second long full HD 1080p video clip with no sound. The intention here is to demonstrate video decode and playback capability. You’ll see that the video is very smooth!
 

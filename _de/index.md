@@ -9,6 +9,10 @@ Diese Ausgabe verbindet die vorhandene deutsche und englische Dokumentation mit 
 
 Die ursprüngliche Dokumentation wurde von der [Raspberry Pi Foundation](https://www.raspberrypi.org/) mit Beiträgen aus der Community verfasst.
 
+[KI auf dem Raspberry Pi](ai/index.md) · [Aktuelle Themen](updates.md)
+
+[Raspberry Pi Learning Resources](learning-resources.md){ .md-button }
+
 ## Inhalt
 
 - [Setup/Schnellstart](setup/README.md)

@@ -4,11 +4,11 @@ The Raspberry Pi kernel is stored in GitHub and can be viewed at [github.com/ras
 
 The main Linux kernel is continuously updating; we take long-term releases of the kernel, which are mentioned on the front page, and integrate the changes into the Raspberry Pi kernel. We then create a 'next' branch which contains an unstable port of the kernel; after extensive testing and discussion, we push this to the main branch.
 
-- [Updating your kernel](updating.md)
-- [Building a new kernel](building.md)
-- [Configuring the kernel](configuring.md)
-- [Applying patches to the kernel](patching.md)
-- [Getting the kernel headers](headers.md)
+- [Updating](updating.md)
+- [Building](building.md)
+- [Configuring](configuring.md)
+- [Patching](patching.md)
+- [Headers](headers.md)
 
 ## Getting your code into the kernel
 

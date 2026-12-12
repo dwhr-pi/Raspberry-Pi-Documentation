@@ -20,7 +20,7 @@ Für diejenigen, die das Compute Module eMMC nur als Massenspeichergerät unter 
 
 Bitte stellen Sie sicher, dass Sie nicht auf USB-Geräte schreiben, während das Installationsprogramm ausgeführt wird.
 
-1. Laden Sie das [Windows-Installationsprogramm](https://github.com/raspberrypi/usbboot/raw/master/win32/rpiboot_setup.exe) herunter und führen Sie es aus, um die Treiber und das Boot-Tool zu installieren.
+1. Laden Sie das [Windows-Installationsprogramm](https://github.com/raspberrypi/usbboot#windows) herunter und führen Sie es aus, um die Treiber und das Boot-Tool zu installieren.
 1. Stecken Sie den USB-Anschluss Ihres Host-PCs in den CMIO USB SLAVE-Anschluss und stellen Sie sicher, dass J4 auf die Position EN eingestellt ist.
 1. Schalten Sie die CMIO-Platine ein; Windows sollte nun die Hardware finden und den Treiber installieren.
 1. Führen Sie nach Abschluss der Treiberinstallation das zuvor installierte Tool „RPiBoot.exe“ aus.

@@ -1,6 +1,6 @@
-# THIS PAGE IS NOW DEPRECATED
+# Hello audio
 
-# Hello Audio
+**Historical instructions.** This demo is one of the [`hello_pi` examples](README.md) for the legacy Raspberry Pi software stack.
 
 This demo just demonstrates audio output. It plays a sine wave, which makes a kind of 'WOO WOO WOO' sound.
 

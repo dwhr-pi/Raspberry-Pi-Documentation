@@ -1,6 +1,6 @@
-# DIESE SEITE IST JETZT VERALTET
-
 # Hallo Fraktal
+
+**Historische Anleitung.** Diese Demo gehört zu den [`hello_pi`-Beispielen](README.md) für den früheren Raspberry-Pi-Software-Stack.
 
 Dieses zeigt zwei überlagerte Fraktale, eines über dem anderen. Sie können die Maus bewegen, um die Form des Fraktals in Echtzeit zu ändern. Dies soll auch das OpenGL ES-Rendering demonstrieren. Einige von Ihnen erkennen vielleicht, dass dies das [Mandelbrot-Fraktal] ist (https://en.wikipedia.org/wiki/Mandelbrot_set).
 

@@ -1,6 +1,6 @@
-# THIS PAGE IS NOW DEPRECATED
+# Hello teapot
 
-# Hello Teapot
+**Historical instructions.** This demo is one of the [`hello_pi` examples](README.md) for the legacy Raspberry Pi software stack.
 
 This displays a spinning teapot with the video clip from `hello_video` texture-mapped onto its surface. It's pretty impressive! You may recognise the teapot model if you’re familiar with a piece of software called [Blender](https://en.wikipedia.org/wiki/Blender_(software)). This demonstrates OpenGL ES rendering and video decoding/playback at the same time.
 

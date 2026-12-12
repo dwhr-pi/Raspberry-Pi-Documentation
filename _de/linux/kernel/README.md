@@ -4,11 +4,11 @@ Der Raspberry Pi-Kernel ist in GitHub gespeichert und kann unter [github.com/ras
 
 Der Haupt-Linux-Kernel wird ständig aktualisiert; wir nehmen Langzeit-Releases des Kernels, die auf der Titelseite erwähnt werden, und integrieren die Änderungen in den Raspberry-Pi-Kernel. Wir erstellen dann einen 'nächsten' Zweig, der eine instabile Portierung des Kernels enthält; nach umfangreichen Tests und Diskussionen schieben wir dies in den Hauptzweig.
 
-- [Aktualisieren Ihres Kernels](updating.md)
-- [Erstellen eines neuen Kernels](building.md)
-- [Kernel konfigurieren](configuring.md)
-- [Anwenden von Patches auf den Kernel](patching.md)
-- [Kernel-Header abrufen](headers.md)
+- [Aktualisierung](updating.md)
+- [Building](building.md)
+- [Konfigurieren](configuring.md)
+- [Patching](patching.md)
+- [Header](headers.md)
 
 ## Code in den Kernel einbinden
 

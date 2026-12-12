@@ -1,5 +1,7 @@
 # _libcamera_ installation for Raspberry Pi
 
+**Historical libcamera installation.** This page records setup on Raspberry Pi OS Buster in 2020. For current Raspberry Pi OS releases, see the [official rpicam-apps and Picamera2 guide](https://www.raspberrypi.com/documentation/accessories/camera-software.html).
+
 ## Preparing your Pi
 
 Your Raspberry Pi should be running the latest version of the Raspberry Pi OS (_Buster_ at the time of writing), and the camera and I2C interfaces must both be enabled (check the _Interfaces_ tab of the _Raspberry Pi Configuration_ tool, from the _Preferences_ menu). First ensure your system, firmware and all its applications and repositories are up to date by entering the following commands into a terminal window.
@@ -76,4 +78,4 @@ build/src/qcam/qcam
 
 You can find out more in the _Raspberry Pi Camera Algorithm and Tuning Guide_, [here](rpi_SOFT_libcamera_1p0.pdf).
 
-Information on writing your own kernel modules to support new CSI-2 cameras and bridge chips can be found [here](csi-2-usage.md).
+[CSI-2 cameras and bridge chips](csi-2-usage.md)

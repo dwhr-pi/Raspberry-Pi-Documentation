@@ -1,5 +1,7 @@
 # Kameramodul
 
+[Raspberry Pi AI Camera einrichten](../../ai/ai-camera.md)
+
 Die Raspberry Pi Kameramodule sind offizielle Produkte der Raspberry Pi Foundation. Das ursprüngliche 5-Megapixel-Modell wurde 2013 [veröffentlicht](https://www.raspberrypi.org/blog/camera-board-available-for-sale/) und ein 8-Megapixel-[Camera Module v2](https://www.raspberrypi.org/products/camera-module-v2/) wurde [released](https://www.raspberrypi.org/blog/new-8-megapixel-camera-board-sale-25/) in 2016. Für beide Iterationen gibt es Versionen mit sichtbarem Licht und Infrarot. Eine 12 Megapixel [Hochwertige Kamera](https://www.raspberrypi.org/products/raspberry-pi-high-quality-camera/) wurde [veröffentlicht](https://www.raspberrypi.org/blog/new-product-raspberry-pi-high-quality-camera-on-sale-now-at-50/) im Jahr 2020. Es gibt keine Infrarot-Version der HQ-Kamera, jedoch der [IR-Filter kann entfernt werden](hqcam_filter_removal.md) bei Bedarf.
 
 ## Hardware-Spezifikation
