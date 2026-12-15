@@ -1,3 +1,15 @@
+## Lokale Docs starten
+
+**Im Browser:** [Deutsch](http://127.0.0.1:18437/) · [Englisch](http://127.0.0.1:18437/en/)
+
+Der Windows-Desktoplink **Lokale Docs starten** startet die fünf Vorschauen und öffnet ihre Startseiten. Von diesem Repository aus lässt sich diese Vorschau einzeln starten:
+
+```powershell
+python ..\DietPi-Docs\scripts\start-local-docs.py --project raspberry
+```
+
+Der gemeinsame Starter liegt im benachbarten Checkout `DietPi-Docs`. Ohne `--project` startet er alle fünf Vorschauen.
+
 <p align="center">
   <img src="shared/assets/raspberry-pi-logo.svg" alt="Raspberry-Pi-Logo" width="120" height="120">
 </p>
