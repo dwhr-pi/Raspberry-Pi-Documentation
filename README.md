@@ -1,6 +1,8 @@
 ## Lokale Docs starten
 
-**Im Browser:** [Deutsch](http://127.0.0.1:18437/) · [Englisch](http://127.0.0.1:18437/en/)
+**Windows-Einzelstart:** Doppelklick auf [start-docs.cmd](start-docs.cmd) oder auf die Desktop-Verknüpfung **Raspberry Pi Docs starten**. Zum Anpassen der Startdatei: Rechtsklick auf start-docs.cmd und Bearbeiten. Die gemeinsame Python-Startlogik liegt im Nachbar-Repository DietPi-Docs. Eine neue Desktop-Verknüpfung erstellst du per Rechtsklick auf start-docs.cmd → Senden an → Desktop (Verknüpfung erstellen). Beim Start prüft der gemeinsame Starter die erreichbaren Sprachfassungen und deren Favicons. Das Prüfprotokoll liegt unter `%LOCALAPPDATA%/Docs-Start`.
+
+**Im Browser:** [Deutsch](http://127.0.0.1:18438/) · [Englisch](http://127.0.0.1:18438/en/)
 
 Der Windows-Desktoplink **Lokale Docs starten** startet die fünf Vorschauen und öffnet ihre Startseiten. Von diesem Repository aus lässt sich diese Vorschau einzeln starten:
 
@@ -58,13 +60,13 @@ python3 -m venv .venv
 .venv/bin/python scripts/serve.py
 ```
 
-Sobald im Terminal die Adresse erscheint, öffne [Deutsch](http://127.0.0.1:18437/) oder [English](http://127.0.0.1:18437/en/). Die Sprachauswahl steht neben der Suche. Beide Fassungen laufen auf Port **18437** und sind nur lokal erreichbar.
+Sobald im Terminal die Adresse erscheint, öffne [Deutsch](http://127.0.0.1:18438/) oder [English](http://127.0.0.1:18438/en/). Die Sprachauswahl steht neben der Suche. Beide Fassungen laufen auf Port **18438** und sind nur lokal erreichbar.
 
 - Deutsche Seiten bearbeitest du in [`_de`](_de/index.md), englische in [`_en`](_en/index.md).
 - Bilder und Downloads für beide Fassungen liegen in [`shared`](shared/).
 - Nach einer Änderung beendest du den Server mit `Ctrl+C` und startest ihn mit demselben Befehl neu. So werden beide Fassungen aus den aktuellen Dateien gebaut.
 
-Falls der Standardport belegt ist, starte den Server auf einem anderen freien Port, etwa mit `.venv/bin/python scripts/serve.py --port 18438`. Verwende dann diesen Port in beiden Browseradressen.
+Falls der Standardport belegt ist, starte den Server auf einem anderen freien Port, etwa mit `.venv/bin/python scripts/serve.py --port 18439`. Verwende dann diesen Port in beiden Browseradressen.
 
 ## English
 

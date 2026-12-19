@@ -1,6 +1,6 @@
 site_name: Raspberry PI Docs
 site_description: Deutsch-englische Raspberry-Pi-Dokumentation
-site_url: http://127.0.0.1:18437/
+site_url: http://127.0.0.1:18438/
 repo_name: Raspberry-Pi-Documentation
 repo_url: https://github.com/dwhr-pi/Raspberry-Pi-Documentation
 edit_uri: ""

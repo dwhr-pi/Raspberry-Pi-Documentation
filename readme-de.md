@@ -46,13 +46,13 @@ python3 -m venv .venv
 .venv/bin/python scripts/serve.py
 ```
 
-Sobald im Terminal die Adresse erscheint, öffne [Deutsch](http://127.0.0.1:18437/) oder [English](http://127.0.0.1:18437/en/). Die Sprachauswahl steht neben der Suche. Beide Fassungen laufen auf Port **18437** und sind nur lokal erreichbar.
+Sobald im Terminal die Adresse erscheint, öffne [Deutsch](http://127.0.0.1:18438/) oder [English](http://127.0.0.1:18438/en/). Die Sprachauswahl steht neben der Suche. Beide Fassungen laufen auf Port **18438** und sind nur lokal erreichbar.
 
 - Deutsche Seiten bearbeitest du in [`_de`](_de/index.md), englische in [`_en`](_en/index.md).
 - Bilder und Downloads für beide Fassungen liegen in [`shared`](shared/).
 - Nach einer Änderung beendest du den Server mit `Ctrl+C` und startest ihn mit demselben Befehl neu. So werden beide Fassungen aus den aktuellen Dateien gebaut.
 
-Falls der Standardport belegt ist, starte den Server auf einem anderen freien Port, etwa mit `.venv/bin/python scripts/serve.py --port 18438`. Verwende dann diesen Port in beiden Browseradressen.
+Falls der Standardport belegt ist, starte den Server auf einem anderen freien Port, etwa mit `.venv/bin/python scripts/serve.py --port 18439`. Verwende dann diesen Port in beiden Browseradressen.
 
 ## English
 

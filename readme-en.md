@@ -46,13 +46,13 @@ python3 -m venv .venv
 .venv/bin/python scripts/serve.py
 ```
 
-When the address appears in your terminal, open [English](http://127.0.0.1:18437/en/) or [Deutsch](http://127.0.0.1:18437/). The language switcher is next to search. Both editions use port **18437** and are available locally.
+When the address appears in your terminal, open [English](http://127.0.0.1:18438/en/) or [Deutsch](http://127.0.0.1:18438/). The language switcher is next to search. Both editions use port **18438** and are available locally.
 
 - Edit English pages in [`_en`](_en/index.md) and German pages in [`_de`](_de/index.md).
 - Images and downloads used by both editions are in [`shared`](shared/).
 - After an edit, stop the server with `Ctrl+C` and start it again with the same command. This rebuilds both editions from the current files.
 
-If the default port is busy, choose another available port, for example by running `.venv/bin/python scripts/serve.py --port 18438`. Use that port in both browser addresses.
+If the default port is busy, choose another available port, for example by running `.venv/bin/python scripts/serve.py --port 18439`. Use that port in both browser addresses.
 
 ## New topics
 

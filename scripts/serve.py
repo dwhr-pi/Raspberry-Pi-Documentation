@@ -11,7 +11,7 @@ from tempfile import TemporaryDirectory
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--port", type=int, default=18437)
+    parser.add_argument("--port", type=int, default=18438)
     args = parser.parse_args()
     project = Path(__file__).resolve().parents[1]
 
